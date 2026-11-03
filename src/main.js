@@ -7,6 +7,7 @@ import "./css/about.css";
 import "./css/projects.css";
 import "./css/contact.css";
 import "./css/footer.css";
+import "./css/react-parity.css";
 
 console.log("Dev-Hive JS cargado");
 
@@ -249,6 +250,24 @@ const navLinks = document.querySelectorAll(
     '.navbar a[href^="#"]'
 );
 
+const menuToggle = document.querySelector(".menu-toggle");
+const navList = document.querySelector(".navbar nav ul");
+
+if (menuToggle && navList) {
+    menuToggle.addEventListener("click", () => {
+        const menuOpen =
+            menuToggle.getAttribute("aria-expanded") === "true";
+        const nextMenuOpen = !menuOpen;
+
+        menuToggle.setAttribute("aria-expanded", String(nextMenuOpen));
+        menuToggle.setAttribute(
+            "aria-label",
+            nextMenuOpen ? "Cerrar menú" : "Abrir menú"
+        );
+        navList.classList.toggle("active", nextMenuOpen);
+    });
+}
+
 navLinks.forEach((link) => {
     link.addEventListener("click", (event) => {
         const targetId =
@@ -258,9 +277,65 @@ navLinks.forEach((link) => {
         if (!target) return;
         event.preventDefault();
 
+        document.querySelectorAll(".navbar .nav-link").forEach((navLink) => {
+            navLink.classList.toggle(
+                "active",
+                navLink.getAttribute("href") === targetId
+            );
+        });
+
+        if (menuToggle && navList) {
+            menuToggle.setAttribute("aria-expanded", "false");
+            menuToggle.setAttribute("aria-label", "Abrir menú");
+            navList.classList.remove("active");
+        }
+
         target.scrollIntoView({
             behavior: "smooth",
             block: "start"
         });
     });
 });
+
+document.addEventListener("keydown", (event) => {
+    if (
+        event.key === "Escape" &&
+        menuToggle &&
+        navList &&
+        menuToggle.getAttribute("aria-expanded") === "true"
+    ) {
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-label", "Abrir menú");
+        navList.classList.remove("active");
+        menuToggle.focus();
+    }
+});
+
+const sectionNavigationObserver = new IntersectionObserver(
+    (entries) => {
+        entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+
+            document.querySelectorAll(".navbar .nav-link").forEach((link) => {
+                link.classList.toggle(
+                    "active",
+                    link.getAttribute("href") === `#${entry.target.id}`
+                );
+            });
+        });
+    },
+    {
+        rootMargin: "-45% 0px -50% 0px"
+    }
+);
+
+["home", "services", "technologies", "about", "projects", "contact"]
+    .map((id) => document.getElementById(id))
+    .filter(Boolean)
+    .forEach((section) => sectionNavigationObserver.observe(section));
+
+const currentYear = document.querySelector("#current-year");
+
+if (currentYear) {
+    currentYear.textContent = String(new Date().getFullYear());
+}

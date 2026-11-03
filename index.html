@@ -22,21 +22,37 @@
          NAVBAR
          ========================= -->
 
-    <header>
-      <div class="container">
+    <header class="navbar">
+      <div class="container navbar-container">
 
-        <a href="#home" class="logo">
-          Dev-Hive
+        <a href="#home" class="logo" aria-label="Dev-Hive, inicio">
+          <svg class="logo-mark" viewBox="0 0 280 190" aria-hidden="true">
+            <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5">
+              <path d="M140 5 102 52 140 181 178 52 140 5Z" />
+              <path d="M140 5v158M102 52l38 32 38-32" />
+              <path d="m20 68 59 8 51 105-103-55L20 68Z" />
+              <path d="m20 68 57 58 2-50m-50 50 101 55" />
+              <path d="m260 68-59 8-51 105 103-55 7-58Z" />
+              <path d="m260 68-57 58-2-50m50 50-101 55" />
+            </g>
+          </svg>
+          <span>DEV HIVE</span>
         </a>
+
+        <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
 
         <nav>
           <ul>
-            <li><a href="#home">Inicio</a></li>
-            <li><a href="#services">Servicios</a></li>
-            <li><a href="#technologies">Tecnologías</a></li>
-            <li><a href="#about">Nosotros</a></li>
-            <li><a href="#projects">Proyectos</a></li>
-            <li><a href="#contact">Contacto</a></li>
+            <li><a class="nav-link active" href="#home">Inicio</a></li>
+            <li><a class="nav-link" href="#services">Servicios</a></li>
+            <li><a class="nav-link" href="#technologies">Tecnologías</a></li>
+            <li><a class="nav-link" href="#about">Nosotros</a></li>
+            <li><a class="nav-link" href="#projects">Proyectos</a></li>
+            <li><a class="nav-link" href="#contact">Contacto</a></li>
           </ul>
         </nav>
 
@@ -52,32 +68,44 @@
 
       <section class="hero" id="home">
 
-        <div class="container">
+        <div class="hero-content">
 
           <p class="hero-tag">
-            DESARROLLO DE SOFTWARE
+            SOFTWARE &amp; WEB DEVELOPMENT
           </p>
 
-          <h1>
-            Soluciones digitales
-            <span>para tu negocio</span>
+          <h1 class="hero-title">
+            Construyendo los sueños
+            <span>en otros mundos digitales</span>
           </h1>
 
           <p class="hero-description">
-            Creamos soluciones de software modernas, escalables
-            y adaptadas a las necesidades de cada proyecto.
+            Creamos soluciones digitales modernas, rápidas y adaptadas a las necesidades de cada proyecto.
           </p>
 
           <div class="hero-buttons">
 
-            <a href="#contact" class="btn">
-              Contactarnos
-            </a>
+            <a href="#services" class="btn">Nuestros Servicios</a>
 
-            <a href="#projects" class="btn-secondary">
-              Ver proyectos
-            </a>
+            <a href="#projects" class="btn btn-outline">Ver Proyectos</a>
 
+          </div>
+
+          <div class="hero-stats" aria-label="Estadísticas de Dev-Hive">
+            <div class="hero-stat">
+              <span class="hero-stat-value">40+</span>
+              <span class="hero-stat-label">Proyectos entregados</span>
+            </div>
+            <span class="hero-stat-divider" aria-hidden="true"></span>
+            <div class="hero-stat">
+              <span class="hero-stat-value">98%</span>
+              <span class="hero-stat-label">Clientes satisfechos</span>
+            </div>
+            <span class="hero-stat-divider" aria-hidden="true"></span>
+            <div class="hero-stat">
+              <span class="hero-stat-value">24h</span>
+              <span class="hero-stat-label">Tiempo de respuesta</span>
+            </div>
           </div>
 
         </div>
@@ -98,12 +126,11 @@
           </p>
 
           <h2>
-            Nuestras soluciones
+            Lo que hacemos
           </h2>
 
           <p class="section-description">
-            Desarrollamos herramientas digitales pensadas para
-            resolver problemas reales.
+            Soluciones tecnológicas diseñadas para ayudarte a crecer.
           </p>
 
           <div class="services-grid">
@@ -115,8 +142,7 @@
               </h3>
 
               <p>
-                Sitios web modernos, rápidos y adaptados
-                a diferentes dispositivos.
+                Creamos sitios web modernos, rápidos y adaptables.
               </p>
 
             </article>
@@ -129,8 +155,7 @@
               </h3>
 
               <p>
-                Aplicaciones diseñadas para mejorar procesos
-                y facilitar el trabajo.
+                Desarrollamos aplicaciones pensadas para las necesidades de cada proyecto.
               </p>
 
             </article>
@@ -139,12 +164,11 @@
             <article class="service-card">
 
               <h3>
-                Software a Medida
+                Soluciones Digitales
               </h3>
 
               <p>
-                Sistemas desarrollados específicamente para
-                las necesidades de cada negocio.
+                Diseñamos soluciones digitales eficientes y escalables.
               </p>
 
             </article>
@@ -169,20 +193,22 @@
           </p>
 
           <h2>
-            Construido con tecnología moderna
+            Tecnologías que utilizamos
           </h2>
 
           <p class="section-description">
-            Utilizamos herramientas actuales para crear
-            soluciones eficientes y escalables.
+            Herramientas modernas para crear soluciones digitales eficientes.
           </p>
 
-          <div class="technologies-list">
-
-            <span>HTML</span>
-            <span>CSS</span>
-            <span>JavaScript</span>
-
+          <div class="technologies-grid">
+            <article class="technology-card" style="--tech-color: #e34f26"><span class="technology-icon">&lt;/&gt;</span><h3>HTML</h3></article>
+            <article class="technology-card" style="--tech-color: #1572b6"><span class="technology-icon">#</span><h3>CSS</h3></article>
+            <article class="technology-card" style="--tech-color: #f7df1e"><span class="technology-icon">JS</span><h3>JavaScript</h3></article>
+            <article class="technology-card" style="--tech-color: #61dafb"><span class="technology-icon">⚛</span><h3>React</h3></article>
+            <article class="technology-card" style="--tech-color: #646cff"><span class="technology-icon">V</span><h3>Vite</h3></article>
+            <article class="technology-card" style="--tech-color: #f05032"><span class="technology-icon">◆</span><h3>Git</h3></article>
+            <article class="technology-card" style="--tech-color: #777bb4"><span class="technology-icon">php</span><h3>PHP</h3></article>
+            <article class="technology-card" style="--tech-color: #4479a1"><span class="technology-icon">▤</span><h3>MySQL</h3></article>
           </div>
 
         </div>
@@ -203,12 +229,11 @@
           </p>
 
           <h2>
-            ¿Por qué Dev-Hive?
+            Creamos tecnología con propósito
           </h2>
 
           <p class="section-description">
-            Buscamos combinar tecnología, diseño y funcionalidad
-            para crear productos digitales útiles.
+            Transformamos ideas en soluciones digitales funcionales, escalables y pensadas para resolver desafíos reales.
           </p>
 
 
@@ -219,12 +244,11 @@
               <span>01</span>
 
               <h3>
-                Desarrollo rápido
+                Innovación
               </h3>
 
               <p>
-                Buscamos crear soluciones eficientes sin
-                sacrificar la calidad.
+                Exploramos nuevas ideas y enfoques para crear soluciones digitales.
               </p>
 
             </article>
@@ -235,12 +259,11 @@
               <span>02</span>
 
               <h3>
-                Enfoque personalizado
+                Experiencia
               </h3>
 
               <p>
-                Cada proyecto se adapta a las necesidades
-                específicas del cliente.
+                Diseñamos cada proyecto pensando en las personas que lo utilizan.
               </p>
 
             </article>
@@ -251,12 +274,11 @@
               <span>03</span>
 
               <h3>
-                Escalabilidad
+                Compromiso
               </h3>
 
               <p>
-                Diseñamos pensando en el crecimiento futuro
-                del proyecto.
+                Acompañamos cada proyecto con transparencia y atención al detalle.
               </p>
 
             </article>
@@ -265,6 +287,38 @@
 
         </div>
 
+      </section>
+
+      <section class="corporate-values" id="values">
+        <div class="container corporate-values-container">
+          <p class="section-tag">LO QUE NOS DEFINE</p>
+          <h2 class="corporate-values-heading">Valores corporativos</h2>
+          <p class="corporate-values-description">
+            Principios que guían cada idea, cada decisión y cada solución que construimos.
+          </p>
+          <div class="corporate-values-grid">
+            <article class="corporate-value-card">
+              <span class="corporate-value-number">01</span><span class="corporate-value-icon" aria-hidden="true">✦</span>
+              <h3>Innovación</h3><p>Buscamos nuevas ideas y enfoques para crear soluciones digitales.</p>
+            </article>
+            <article class="corporate-value-card">
+              <span class="corporate-value-number">02</span><span class="corporate-value-icon" aria-hidden="true">★</span>
+              <h3>Excelencia</h3><p>Damos lo mejor en cada etapa y cuidamos cada detalle.</p>
+            </article>
+            <article class="corporate-value-card">
+              <span class="corporate-value-number">03</span><span class="corporate-value-icon" aria-hidden="true">◇</span>
+              <h3>Honestidad</h3><p>Actuamos con transparencia y sinceridad con nuestros clientes.</p>
+            </article>
+            <article class="corporate-value-card">
+              <span class="corporate-value-number">04</span><span class="corporate-value-icon" aria-hidden="true">✓</span>
+              <h3>Calidad</h3><p>Creamos productos funcionales con altos estándares.</p>
+            </article>
+            <article class="corporate-value-card">
+              <span class="corporate-value-number">05</span><span class="corporate-value-icon" aria-hidden="true">♡</span>
+              <h3>Orientación al cliente</h3><p>Priorizamos las necesidades y expectativas de cada cliente.</p>
+            </article>
+          </div>
+        </div>
       </section>
 
 
@@ -281,69 +335,42 @@
           </p>
 
           <h2>
-            Proyectos destacados
+            Algunos de nuestros proyectos
           </h2>
 
           <p class="section-description">
-            Algunos ejemplos de las soluciones digitales que
-            podemos desarrollar.
+            Una selección de proyectos y soluciones que hemos desarrollado.
           </p>
 
-
-          <article class="project-card">
-
-            <div class="project-image">
-
-              <div class="project-image-content">
-
-                <span>
-                  DEV-HIVE
-                </span>
-
-                <strong>
-                  ERP
-                </strong>
-
+          <div class="projects-grid">
+            <article class="project-card">
+              <div class="project-thumbnail">
+                <svg class="project-logo-mark" viewBox="0 0 280 190" aria-hidden="true">
+                  <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+                    <path d="M140 5 102 52 140 181 178 52 140 5Z" /><path d="M140 5v158M102 52l38 32 38-32" />
+                    <path d="m20 68 59 8 51 105-103-55L20 68Z" /><path d="m260 68-59 8-51 105 103-55 7-58Z" />
+                  </g>
+                </svg>
               </div>
-
-            </div>
-
-
-            <div class="project-content">
-
-              <span class="project-tag">
-                SOFTWARE EMPRESARIAL
-              </span>
-
-              <h3>
-                Sistema ERP
-              </h3>
-
-              <p>
-                Plataforma empresarial diseñada para gestionar
-                ventas, inventario y diferentes procesos internos
-                desde un solo lugar.
-              </p>
-
-
-              <div class="project-tech">
-
-                <span>HTML</span>
-                <span>CSS</span>
-                <span>JavaScript</span>
-                <span>PHP</span>
-                <span>MySQL</span>
-
+              <div class="project-card-content">
+                <p class="project-category">Desarrollo Web</p>
+                <h3>Dev-Hive</h3>
+                <p class="project-description">Sitio web moderno para una empresa de desarrollo de software.</p>
+                <span class="project-arrow" aria-hidden="true">→</span>
               </div>
-
-
-              <a href="#" class="project-link">
-                Ver proyecto →
-              </a>
-
-            </div>
-
-          </article>
+            </article>
+            <article class="project-card">
+              <div class="project-thumbnail project-thumbnail--decare">
+                <span class="project-thumbnail-glyph">D</span>
+              </div>
+              <div class="project-card-content">
+                <p class="project-category">Full-Stack</p>
+                <h3>Pijamas Decare</h3>
+                <p class="project-description">Tienda en línea con catálogo, carrito, inventario y facturación.</p>
+                <span class="project-arrow" aria-hidden="true">→</span>
+              </div>
+            </article>
+          </div>
 
         </div>
 
@@ -378,40 +405,7 @@
           </div>
 
 
-          <div class="contact-content">
-
-
-            <div class="contact-info">
-
-              <h3>
-                Hablemos
-              </h3>
-
-              <p>
-                Estamos listos para escuchar tu idea,
-                entender tus necesidades y ayudarte a
-                encontrar la mejor solución.
-              </p>
-
-
-              <div class="contact-details">
-
-                <p>
-                  <span>Correo</span>
-                  info@dev-hive.com
-                </p>
-
-                <p>
-                  <span>Teléfono</span>
-                  +57 300 000 0000
-                </p>
-
-              </div>
-
-            </div>
-
-
-            <form class="contact-form">
+          <form class="contact-form">
 
               <div class="form-group">
 
@@ -476,9 +470,7 @@
                 aria-live="polite"
               ></p>
 
-            </form>
-
-          </div>
+          </form>
 
         </div>
 
@@ -500,16 +492,10 @@
 
           <div class="footer-brand">
 
-            <a
-              href="#home"
-              class="footer-logo"
-            >
-              Dev-Hive
-            </a>
+            <a href="#home" class="footer-logo">DEV HIVE</a>
 
             <p>
-              Soluciones digitales modernas,
-              escalables y pensadas para tu negocio.
+              Construimos soluciones digitales modernas para el futuro.
             </p>
 
           </div>
@@ -521,29 +507,12 @@
               Navegación
             </h3>
 
-            <a href="#home">Inicio</a>
-            <a href="#services">Servicios</a>
-            <a href="#technologies">Tecnologías</a>
-            <a href="#about">Nosotros</a>
-            <a href="#projects">Proyectos</a>
-            <a href="#contact">Contacto</a>
-
-          </div>
-
-
-          <div class="footer-contact">
-
-            <h3>
-              Contacto
-            </h3>
-
-            <p>
-              info@dev-hive.com
-            </p>
-
-            <p>
-              +57 300 000 0000
-            </p>
+            <a class="footer-link" href="#home">Inicio</a>
+            <a class="footer-link" href="#services">Servicios</a>
+            <a class="footer-link" href="#technologies">Tecnologías</a>
+            <a class="footer-link" href="#about">Nosotros</a>
+            <a class="footer-link" href="#projects">Proyectos</a>
+            <a class="footer-link" href="#contact">Contacto</a>
 
           </div>
 
@@ -552,13 +521,7 @@
 
         <div class="footer-bottom">
 
-          <p>
-            © 2026 Dev-Hive. Todos los derechos reservados.
-          </p>
-
-          <p>
-            Hecho con tecnología y creatividad.
-          </p>
+          © <span id="current-year">2026</span> Dev-Hive. Todos los derechos reservados.
 
         </div>
 

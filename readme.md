@@ -15,11 +15,13 @@ Esta primera versión utiliza **HTML, CSS y JavaScript**, con **Vite** como herr
 - Sección de servicios.
 - Sección de tecnologías.
 - Sección "Nosotros".
+- Sección de valores corporativos.
 - Sección de proyectos destacados.
 - Formulario de contacto con validación básica mediante JavaScript.
 - Footer con información y enlaces.
 - Animaciones al hacer scroll.
 - Efectos interactivos con `mousemove`.
+- Navegación responsive con indicador de sección activa.
 - Botón para volver al inicio.
 - Diseño responsive.
 - Estilos CSS separados por sección.
